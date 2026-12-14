@@ -1,9 +1,9 @@
 # q-test
 
 A kdb+/q testing framework built by studying four existing ones —
-[`kdb/qunit`](../ThirdParty/kdb/qunit) (timestored's QUnit), [`q-unit`](../ThirdParty/q-unit)
-(jasraj's q-unit/qamcrest), [`qspec`](../ThirdParty/qspec) (nugend's rspec-inspired
-DSL), and [`resq`](../ThirdParty/resq) (a qspec-compatible superset) — plus
+[`kdb/qunit`](../A_ThirdParty/kdb/qunit) (timestored's QUnit), [`q-unit`](../A_ThirdParty/q-unit)
+(jasraj's q-unit/qamcrest), [`qspec`](../A_ThirdParty/qspec) (nugend's rspec-inspired
+DSL), and [`resq`](../A_ThirdParty/resq) (a qspec-compatible superset) — plus
 [`q-desc`](../q-desc)'s `testFramework`, which generates fuzz test cases
 from a function's declared signature. q-test keeps what those frameworks
 each do best and combines it in one small, dependency-free engine:
